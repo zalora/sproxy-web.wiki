@@ -1,1 +1,0 @@
-The repo has publicly enabled wiki. ~ IdeaEngine007 
